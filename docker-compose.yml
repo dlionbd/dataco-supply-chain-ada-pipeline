@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    container_name: dataco-pg
+    environment:
+      POSTGRES_USER: dataco
+      POSTGRES_PASSWORD: dataco
+      POSTGRES_DB: supply_chain
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+volumes:
+  pg_data:

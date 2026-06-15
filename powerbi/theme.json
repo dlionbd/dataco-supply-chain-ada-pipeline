@@ -1,0 +1,17 @@
+{
+  "name": "Supply Chain Executive",
+  "dataColors": ["#1F4E79", "#2E75B6", "#9DC3E6", "#FFA500", "#C00000", "#548235", "#7030A0", "#404040"],
+  "background": "#FFFFFF",
+  "foreground": "#1F4E79",
+  "tableAccent": "#1F4E79",
+  "good": "#548235",
+  "neutral": "#FFA500",
+  "bad": "#C00000",
+  "textClasses": {
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI",
+      "color": "#1F4E79"
+    }
+  }
+}
